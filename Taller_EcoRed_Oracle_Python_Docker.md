@@ -371,9 +371,27 @@ docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env eco
 
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
 
+<img width="965" height="35" alt="image" src="https://github.com/user-attachments/assets/121916f5-93fe-47a3-8262-1948ba7c6d24" />
+
+Con el run ahora se ejecutará en un contenedor.
+
+<img width="1911" height="382" alt="image" src="https://github.com/user-attachments/assets/c48b9a1d-28e7-4045-b109-6b1ac7736e1f" />
+
+Ahora se ejecuta la imagen en un contenedor.
+
 ### Paso 5.4. Probar la aplicación
 
 Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los registros existentes y registra otra empresa y otro material. Verifica los nuevos datos en Oracle con las consultas del paso 4.5.
+
+<img width="1905" height="320" alt="image" src="https://github.com/user-attachments/assets/16fee3e8-87d2-40c5-a634-98a5c57ed8ce" />
+
+<img width="1579" height="902" alt="image" src="https://github.com/user-attachments/assets/3221d79a-6a98-495c-b660-47d31dfa871b" />
+
+Salen los registros correctamente.
+
+<img width="1487" height="897" alt="image" src="https://github.com/user-attachments/assets/9354c74b-7e84-43a4-82d7-3f0edcfd835c" />
+
+Permitió el registro.
 
 ### Paso 5.5. Comprobar la persistencia de los datos
 
@@ -383,6 +401,14 @@ docker start ecored-container
 ```
 
 Vuelve a abrir http://localhost:8080 y comprueba que los registros continúan disponibles.
+
+<img width="504" height="99" alt="image" src="https://github.com/user-attachments/assets/038c88d3-5cc2-45b7-953e-1f6c337e51f8" />
+
+Lo detuve y lo inicié.
+
+<img width="1601" height="937" alt="image" src="https://github.com/user-attachments/assets/b8284ec3-a497-4280-a706-228750477a9c" />
+
+Al volverlo a abrir, todos los registros están intactos
 
 ## Reto y entregable
 
