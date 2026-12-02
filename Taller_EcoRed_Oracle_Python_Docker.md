@@ -172,6 +172,9 @@ code .
 
 ### Paso 2.2. Identificar los archivos
 
+<img width="392" height="155" alt="image" src="https://github.com/user-attachments/assets/1a034217-6b78-4047-9ac6-ae57da31cb5b" />
+
+
 ```text
 ecored-oracle/
 ├── frontend/
