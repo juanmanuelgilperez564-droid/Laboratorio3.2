@@ -236,13 +236,16 @@ Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa 
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
-
+<img width="1246" height="326" alt="image" src="https://github.com/user-attachments/assets/7957f90b-ae65-4edd-a507-3766c9842d0d" />
+No hubo necesidad de crear un entorno, asi que con pip install -r requirements.txt, funcionó a la perfección y descargó las librerias.
 
 ### Paso 4.2. Ejecutar el backend
 
 ```powershell
 .\.venv\Scripts\python.exe app.py
 ```
+<img width="862" height="261" alt="image" src="https://github.com/user-attachments/assets/fc9d9390-b15f-4eb2-808e-7b42334413ef" />
+Tampoco requirió entorno y con python app.py funcionó.
 
 Abre http://localhost:5000/api/estado. El resultado esperado es:
 
