@@ -171,6 +171,8 @@ code .
 ```
 <img width="501" height="134" alt="image" src="https://github.com/user-attachments/assets/67f4444c-2204-4306-a687-50b4e377c8b7" />
 
+El comando clona el repositorio para tenerlo y modificarlo de manera local.
+
 ### Paso 2.2. Identificar los archivos
 
 
@@ -188,6 +190,9 @@ ecored-oracle/
 ├── .gitignore
 └── .dockerignore
 ```
+<img width="1628" height="382" alt="image" src="https://github.com/user-attachments/assets/ec9cbc56-33a7-46e6-adfc-49d73a9dc15d" />
+
+Se aprecian los archivos correspondientes.
 
 `frontend/` contiene la interfaz; `app.py` contiene el backend; `requirements.txt` contiene las dependencias. No se requiere programar el frontend ni el backend.
 
@@ -197,11 +202,20 @@ ecored-oracle/
 
 En la instancia de OCI, selecciona **Database connection**. En **TLS authentication**, selecciona **TLS** (no Mutual TLS). Copia la cadena completa del servicio `ecored_low` (o el servicio LOW mostrado por OCI), sin el nombre del alias ni el signo igual que lo separa del descriptor. Debe ser el descriptor que empieza por `(description=`. No necesitas descargar un wallet.
 
+<img width="1897" height="496" alt="image" src="https://github.com/user-attachments/assets/f87bdc4c-a222-492c-a02d-f8fa9e2b2d84" />
+
+<img width="1917" height="829" alt="image" src="https://github.com/user-attachments/assets/667f6943-840a-4b8c-9db9-a8f223e54986" />
+
+<img width="1526" height="814" alt="image" src="https://github.com/user-attachments/assets/94d45bb2-d8e8-42f8-a833-28244bdffc25" />
+
 ### Paso 3.2. Crear el archivo de variables de entorno
 
 ```powershell
 Copy-Item .env.example .env
 ```
+<img width="634" height="287" alt="image" src="https://github.com/user-attachments/assets/0a14c1e9-cdac-4411-89d4-2082ce7afbfa" />
+
+<img width="635" height="292" alt="image" src="https://github.com/user-attachments/assets/afd94a76-d472-4c46-b3da-2126d3d7c0df" />
 
 Abre `.env` y reemplaza los valores de ejemplo:
 
@@ -210,8 +224,9 @@ DB_USER=ECORED
 DB_PASSWORD=REEMPLAZAR
 DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
-
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
+
+<img width="1436" height="294" alt="image" src="https://github.com/user-attachments/assets/59538a99-09c7-4ea0-be06-e83fc91d11cc" />
 
 ## Fase 4. Ejecutar y probar desde VS Code
 
@@ -221,6 +236,7 @@ Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa 
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
+
 
 ### Paso 4.2. Ejecutar el backend
 
