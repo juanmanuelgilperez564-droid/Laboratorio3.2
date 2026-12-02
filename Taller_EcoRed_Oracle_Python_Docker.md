@@ -203,12 +203,15 @@ Se aprecian los archivos correspondientes.
 En la instancia de OCI, selecciona **Database connection**. En **TLS authentication**, selecciona **TLS** (no Mutual TLS). Copia la cadena completa del servicio `ecored_low` (o el servicio LOW mostrado por OCI), sin el nombre del alias ni el signo igual que lo separa del descriptor. Debe ser el descriptor que empieza por `(description=`. No necesitas descargar un wallet.
 
 <img width="1525" height="818" alt="image" src="https://github.com/user-attachments/assets/98aae668-617a-4689-bcf6-7c342089cce5" />
+
 (Es importante recalcar que hubo que cambiar la configuración de la lista de acceso)
 
 <img width="574" height="260" alt="image" src="https://github.com/user-attachments/assets/452d19d3-c051-49ed-8f42-edeca7c5efdd" />
+
 (Quitarle esa opción de TLS manual para que de esa forma se actualice automaticamente)
 
 <img width="1478" height="650" alt="image" src="https://github.com/user-attachments/assets/ab7a87be-b3dc-49b8-98d3-8997f091cc58" />
+
 (Activar la opción de TLS en la base de datos)
 
 <img width="1897" height="496" alt="image" src="https://github.com/user-attachments/assets/f87bdc4c-a222-492c-a02d-f8fa9e2b2d84" />
