@@ -341,6 +341,10 @@ CMD ["python", "app.py"]
 
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
 
+<img width="774" height="193" alt="image" src="https://github.com/user-attachments/assets/2ac4e2ed-4a8f-42cb-96c5-63f495c1f585" />
+
+Imagen del dockerfile.
+
 ### Paso 5.2. Construir la imagen
 
 Abre Docker Desktop y ejecuta en la terminal:
@@ -349,6 +353,13 @@ Abre Docker Desktop y ejecuta en la terminal:
 docker build -t ecored-oracle:v1 .
 docker images
 ```
+<img width="1091" height="329" alt="image" src="https://github.com/user-attachments/assets/b8638519-db16-458b-985a-9ee92e027d9c" />
+
+Crear una imagen y revisar las imágenes que hay en el Docker Desktop.
+
+<img width="1911" height="412" alt="image" src="https://github.com/user-attachments/assets/2af33c4f-48d6-4319-a94f-828ad11b1f6c" />
+
+Aquí se encuentran las imagenes.
 
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
